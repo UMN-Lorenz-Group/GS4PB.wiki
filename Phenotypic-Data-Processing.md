@@ -94,11 +94,7 @@ Crookston-MN | USA1 | 47.775 | -96.606 | CR | Crookston
 
 </html>
 
-
-
-
-
-
+The user also needs to set the start and end date for daily weather data collection. In addition, the user can choose to get processed weather data and choose the kernel (linear or gaussian) for environmental relationship. If the user wants to use the location names in the OtherLocName column in the environmental relationship heatmap, check the use otherlocnames checkbox. 
 
 
 
