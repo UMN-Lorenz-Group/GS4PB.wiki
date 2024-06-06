@@ -22,7 +22,7 @@ Once the haplotype library is built, the user can perform pedigree based or popu
   
 Note: There are checkboxes in the filter and imputation page that allows user to select the table that must be used for the remaining steps. 
 
-### Phenotypic Data Processing
+
 
 
 
