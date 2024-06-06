@@ -5,7 +5,7 @@
 
 2. ### Phenotypic Data Processing 
 
-3. ### Cross validation
+3. ### Cross Validation
 
 4. ### Genomic Prediction
 
