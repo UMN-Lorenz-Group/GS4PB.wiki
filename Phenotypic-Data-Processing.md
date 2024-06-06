@@ -14,11 +14,6 @@ In this panel, the user can extract several environmental variables for temperat
 
 The user needs to upload the coordinates file for the locations in the following format: 
 
-Location	Country	Lat	Long	OtherLocName	LocName
-Becker-MN	USA1	45.393	-93.878	BE	Becker
-Crookston-MN	USA1	47.775	-96.606	CR	Crookston
-
-
 <html xmlns:m="http://schemas.microsoft.com/office/2004/12/omml"
 xmlns="http://www.w3.org/TR/REC-html40">
 
