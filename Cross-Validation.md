@@ -8,7 +8,7 @@ For single trait genomic prediction models, the user can k-fold cross validation
 For multi-trait genomic prediction models, k-fold CV is performed for three models implemented in the 'BGLR' package including BRR, RKHS, and Spikes-slab. This allows the user to evaluate the available models and select the model with the best prediction accuracy for genomic prediction. The parameters to set include the number of folds 'k' and the number of replicates. 
 
 ### Multi-environmental CV
-For multi-environmental data, the user can perform five cross validation schemes to select the best model for his/her objective. Currently, the GP models implemented in the BGGE/EnvRtype packages are compared in the cross validation schemes. Three main models with "Main Effect (G+E)", "Homogeneous Variance (G+E+GxE)","Heterogeneous Variance (G+E+GxE_i_)" with and without enviromic covariates are compared.  
+For multi-environmental data, the user can perform five cross validation schemes to select the best model for his/her objective. Currently, the GP models implemented in the BGGE/EnvRtype packages are compared in the cross validation schemes. Three main models with "Main Effect (G+E)", "Homogeneous Variance (G+E+GxE)","Heterogeneous Variance (G+E+GxEi)" with and without enviromic covariates are compared.  
 
 The five CV schemes include: 
 
