@@ -4,7 +4,9 @@ The user can perform k-fold cross validation for single trait and multi-trait ge
 2. CV2, where tested genotypes in tested environments are predicted.
 3. CV0, where tested genotypes in untested novel environments are predicted.
 4. CV00, where novel genotypes in novel environments are predicted.
-5. CV LOFO (Leave One Factor Out), eg: Leave One Test Out/ Leave One Line Out cross validation.
-                                       )
+5. CV LOFO (Leave One Factor Out), eg: Leave One Test Out/ Leave One Line Out cross validation. 
+
+
+                                       
  
  
