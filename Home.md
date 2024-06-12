@@ -1,4 +1,4 @@
-Welcome to the SoyGen2App wiki!
+## Welcome to the SoyGen2App wiki!
 
 ### The SOYGEN2 App implements a genomic selection pipeline designed by public soybean breeders in the US MidWest. The GS pipeline involves steps starting from data management to making selection decisions based on genome estimated breeding values. The steps in the pipeline are depicted in the schematic below. 
 
