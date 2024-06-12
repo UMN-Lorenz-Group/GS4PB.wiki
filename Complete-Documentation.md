@@ -1,4 +1,4 @@
-# Combined Document Title
+# Complete Manual
 
 
 Welcome to the SoyGen2App wiki!
