@@ -1,21 +1,60 @@
 ## Welcome to the GS4PB wiki!
 
-### The GS4PB (Previously SOYGEN2) App implements a genomic selection pipeline designed by public soybean breeders in the US MidWest. The GS pipeline involves steps starting from data management to making selection decisions based on genome estimated breeding values. The steps in the pipeline are depicted in the schematic below. 
+### The GS4PB (Previously SOYGEN2) App implements a genomic selection pipeline. The GS pipeline involves steps starting from data management to making selection decisions based on genome estimated breeding values. The steps in the pipeline are depicted in the schematic below. 
 
 ![PipelinePic_for_Wiki_V2](https://github.com/UMN-Lorenz-Group/GS4PB/assets/12753252/4d19f5ca-1443-461b-a837-78b9e813ae93)
 
-### The recommended method to run the application is via the docker container 
-#### 1) Install docker engine in your system and make sure that is running 
-#### 2) docker pull ivanvishnu/gs4pb:updated
-#### 3) Run docker 
-#### &nbsp; &nbsp; a) On gitbash: winpty docker run -d -p 3838:3838 ivanvishnu/gs4pb:updated 
-#### &nbsp; &nbsp;  b) On other systems: docker run -d -p 3838:3838 ivanvishnu/gs4pb:updated 
-#### 4) Access through the local link: http://localhost:3838/
+# Recommended Method to Run the Application
 
+## I. Using the Docker Container
 
-### 
+1. **Install Docker Engine**  
+   - Download and install the Docker engine for your operating system from [here](https://docs.docker.com/engine/install/).  
+   - Ensure the Docker engine is running when executing Docker commands.  
+   - For a quick introduction to running Docker containers, check out this short video: [Docker Desktop Introduction](https://docs.docker.com/get-started/introduction/get-docker-desktop/).
 
-### II) To install and run the application in Rstudio, 
-#### 1) git clone https://github.com/UMN-Lorenz-Group/GS4PB.git from git bash or terminal 
-#### 2) Open App/app.R in Rstudio and run app 
-#### 3) Follow the easy-to-follow instructions in the app and move through the tabs for sequential implementation of steps in the pipeline
+2. **Pull the Docker Image**  
+   ```bash
+   docker pull ivanvishnu/gs4pb:updated
+   ```
+
+3. **Run the Docker Container**  
+   a) **On Git Bash (Windows)**  
+   - **With Local Directory Binding**  
+     Replace `source` with your target directory:
+     ```bash
+     winpty docker run --mount type=bind,source=$HOME/Downloads/,target=/root/Results -it -p 3838:3838 ivanvishnu/gs4pb:updated
+     ```
+
+   - **Without Local Directory Binding**  
+     ```bash
+     winpty docker run -it -p 3838:3838 ivanvishnu/gs4pb:updated
+     ```
+     After execution, copy the results to your local directory using:
+     ```bash
+     docker cp <container_id>:/root/Results/ $HOME/Downloads/
+     ```
+
+   b) **On Other Systems**  
+   Replace `source` with your target directory:
+   ```bash
+   docker run --mount type=bind,source=$HOME/Downloads/,target=/root/Results -it -p 3838:3838 ivanvishnu/gs4pb:updated
+   ```
+
+4. **Access the Application**  
+   Open your browser and navigate to [http://localhost:3838/](http://localhost:3838/).
+
+---
+
+## II. Installing and Running the Application in RStudio
+
+1. Clone the repository using Git:  
+   ```bash
+   git clone https://github.com/UMN-Lorenz-Group/GS4PB.git
+   ```
+
+2. Open the `App/app.R` file in RStudio and run the application.
+
+3. Follow the app’s guided instructions and move through the tabs for sequential implementation of pipeline steps.
+
+---
