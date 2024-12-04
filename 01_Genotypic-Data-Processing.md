@@ -27,7 +27,7 @@ Once the haplotype library is built, the user can perform pedigree based or popu
 
 The imputed genotype table can be exported for further exploratory analysis, if required.  
 
-![GS4PB_Imputation](https://github.com/user-attachments/assets/3b92f43c-9fc4-4f1a-b40e-0a154c319e15)
+![GS4PB_API_V2](https://github.com/user-attachments/assets/560d7d46-3df0-475b-a340-4d3f4258e5a0)
 
 
 Note: There are checkboxes in the filter and imputation page that allow users to select the table that must be used for the remaining steps. 
