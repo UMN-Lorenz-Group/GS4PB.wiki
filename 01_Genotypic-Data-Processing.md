@@ -11,7 +11,7 @@ Genotypic data can be loaded in VCF file format. The genotypic data file should 
 
 Once uploaded, the genotypic data can be processed further, sites (markers) in the genotype table can be filtered on minimum site fraction and minor allele frequency. Minimum site fraction corresponds to the threshold fraction of lines for which the markers can have missing values. For example, if you set it to 0.8, all the markers that have missing values in more than 80% of the lines will be removed. Taxa (lines/genotypes) can be filtered on minimum not missing, which corresponds to the fraction of markers for which the lines can have missing values. 
 
-![GS4PB_FiltGeno_Ex](https://github.com/user-attachments/assets/b6125fdc-4ae6-4196-9d1b-51662b411d44)
+![GS4PB_FiltGeno_Ex_v2](https://github.com/user-attachments/assets/409a8395-2681-4d21-bd68-b7381c63f1cf)
 
 ### Impute missing genotype scores
 Missing genotypic scores can be imputed using three methods. 
