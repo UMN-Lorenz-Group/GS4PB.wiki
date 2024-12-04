@@ -5,11 +5,6 @@
 
 ![GS4PB_Intro](https://github.com/user-attachments/assets/6fb38883-0348-4fbc-a70f-e2130a6b148c)
 
-## Introduction 
-### The GS pipeline involves steps starting from data management to making selection decisions based on genome estimated breeding values. The schematic below depicts the steps in the pipeline. 
-
-![PipelinePic_for_Wiki_V2](https://github.com/UMN-Lorenz-Group/GS4PB/assets/12753252/4d19f5ca-1443-461b-a837-78b9e813ae93)
-
 # Recommended Method to Run the Application
 
 ## I. Using the Docker Container
@@ -64,3 +59,10 @@
 3. Follow the app’s guided instructions and move through the tabs for sequential implementation of pipeline steps.
 
 ---
+## Introduction 
+### The GS pipeline involves steps starting from data management to making selection decisions based on genome estimated breeding values. The schematic below depicts the steps in the pipeline. 
+
+![PipelinePic_for_Wiki_V2](https://github.com/UMN-Lorenz-Group/GS4PB/assets/12753252/4d19f5ca-1443-461b-a837-78b9e813ae93) 
+
+
+
