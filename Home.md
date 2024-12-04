@@ -1,10 +1,12 @@
 ## Welcome to the GS4PB wiki!
 
-### The GS4PB (Previously SOYGEN2) App implements a genomic selection pipeline. The GS pipeline involves steps starting from data management to making selection decisions based on genome estimated breeding values. The steps in the pipeline are depicted in the schematic below. 
+### The GS4PB (Previously SOYGEN2) App implements a genomic selection pipeline to integrate genotyping, phenotyping, and envirotyping data. The pipeline supports GS for single traits and multi-traits across single and multiple environments.
+ 
 
 ![GS4PB_Intro](https://github.com/user-attachments/assets/6fb38883-0348-4fbc-a70f-e2130a6b148c)
 
-
+## Introduction 
+### The GS pipeline involves steps starting from data management to making selection decisions based on genome estimated breeding values. The schematic below depicts the steps in the pipeline. 
 
 ![PipelinePic_for_Wiki_V2](https://github.com/UMN-Lorenz-Group/GS4PB/assets/12753252/4d19f5ca-1443-461b-a837-78b9e813ae93)
 
