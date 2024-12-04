@@ -6,13 +6,14 @@ Phenotypic data from single and multi-environmental trials can be uploaded in CS
 
 After that, the user must select one or more traits for further analysis including cross validation and genomic prediction. A summary range of trait values are printed in the message box. For multi-env trial data, a plot with distribution of trait values across all the locations in the data is generated. 
 
-Once you select a trait, the genotypic and phenotypic data are merged to create a merged data set. 
+![GS4PB_Pheno_Load_Ex_V2](https://github.com/user-attachments/assets/bbfafe04-83fe-431d-8585-d34e020016c1)
 
 ### Enviromics Data 
 This is an optional step for users who want to use enviromics covariates in their GP models that include GxE effects.  
 In this panel, the user can extract several environmental variables for temperature, precipitation, radiation and also soil variables from public databases. The current version uses the pipeline implemented in the 'EnvRtype' package to extract this data from NASA POWER database and altitude is extracted from SRTM. 
 
 The user needs to upload the coordinates file for the locations in the following format: 
+
 
 <html xmlns:m="http://schemas.microsoft.com/office/2004/12/omml"
 xmlns="http://www.w3.org/TR/REC-html40">
@@ -95,6 +96,9 @@ Crookston-MN | USA1 | 47.775 | -96.606 | CR | Crookston
 </html>
 
 The user also needs to set the start and end date for daily weather data collection. In addition, the user can choose to get processed weather data and choose the kernel (linear or gaussian) for environmental relationship. If the user wants to use the location names in the OtherLocName column in the environmental relationship heatmap, check the use otherlocnames checkbox. 
+
+![GS4PB_Enviromics_Ex_v2](https://github.com/user-attachments/assets/115d7b25-3452-437a-a2f9-43a2902c5b53) 
+
 
 
 
