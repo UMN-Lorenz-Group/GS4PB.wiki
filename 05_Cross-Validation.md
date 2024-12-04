@@ -1,7 +1,7 @@
 # Cross Validation (CV)
 
 ### Single Trait CV
-For single trait genomic prediction models, the user can k-fold cross validation for single trait using the 'bWGR' package. We've preselected three models out of the many available in the package. 
+For single trait genomic prediction models, the user can perform k-fold cross validation for single trait using the 'bWGR' package. We've preselected three models including the Ridge Regression, BayesB, and Bayes LASSO out of the many available in the package. 
 
 ### Multi-trait CV
 
