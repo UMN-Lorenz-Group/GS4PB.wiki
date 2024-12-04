@@ -14,8 +14,9 @@ Environments are defined as combinations of year and locations in which phenotyp
 Fit genomic prediction models taking into account only the main effects or the main effects + GxE effects. The user needs to select one or many years and locations and the type of variance-covariance structure for fitting the model.
 
 
-![Uploading GS4PB_ME_GP_Ex.png…]
 
+
+![GS4PB_ME_GP_Ex](https://github.com/user-attachments/assets/a21201a2-331e-4f7e-a334-b3a510f90988)
 
 
 
