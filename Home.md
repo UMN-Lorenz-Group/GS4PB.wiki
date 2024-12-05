@@ -66,4 +66,4 @@
 
 
 ---
-### Follow the pages on the sidebar for documentation on individual steps
+### Follow the link to the pages on the table of contents for documentation on individual steps
