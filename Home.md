@@ -22,7 +22,10 @@
 3. **Run the Docker Container**  
    a) **On Git Bash (Windows)**  
    - **With Local Directory Binding**  
-     Replace `source` with your target directory:
+     To duplicate results stored in docker directory, bind your target directory on host system. This allows you to check the log file and results 
+     from your app session. The default target directory is set to '$HOME/Downloads/'. If you want to store in other folders, replace `source` with your 
+     target directory
+
      ```bash
      winpty docker run --mount type=bind,source=$HOME/Downloads/,target=/root/Results -it -p 3838:3838 ivanvishnu/gs4pb:updated
      ```
@@ -66,4 +69,4 @@
 
 
 ---
-### Follow the link to the pages on the table of contents for documentation on individual steps
+### Follow the link to documentation on individual steps in the table of contents 
