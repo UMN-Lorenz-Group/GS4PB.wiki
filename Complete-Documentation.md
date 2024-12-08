@@ -1,4 +1,6 @@
-## Welcome to the GS4PB wiki!
+Documentation for all the steps in one page.
+
+## Home - Welcome to the GS4PB wiki!
 
 ### The GS4PB (Previously SOYGEN2) App implements a genomic selection pipeline to integrate genotyping, phenotyping, and envirotyping data. The pipeline supports GS for single traits and multi-traits across single and multiple environments.
  
