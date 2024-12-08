@@ -13,7 +13,7 @@ For multi-trait genomic prediction models, k-fold CV is performed for three mode
 ![GS4PB_MT_CV_V2](https://github.com/user-attachments/assets/120f9d88-13f4-4b42-bce9-f4d704e858aa)
 
 ### Multi-environmental CV
-For multi-environmental data, the user can perform five cross validation schemes to select the best model for his/her objective. Currently, the GP models implemented in the BGGE/EnvRtype packages are compared in the cross validation schemes. Three main models with "Main Effect (G+E)", "Homogeneous Variance (G+E+GxE)","Heterogeneous Variance (G+E+GxEi)" with and without enviromic covariates are compared.  
+For multi-environmental data, the user can perform five cross validation schemes to select the best model for his/her objective. Currently, the GP models implemented in the BGGE/EnvRtype packages are compared in the cross validation schemes. Three models with "Main Effect (G+E) / MM ", "Homogeneous Variance (G+E+GxE) / MDs ","Heterogeneous Variance (G+E+GxEi) / MDe " with and without enviromic covariates are compared.  
 
 The five CV schemes include: 
 
@@ -23,9 +23,8 @@ The five CV schemes include:
 4. CV00, where novel genotypes in novel environments are predicted.
 5. CV LOFO (Leave One Factor Out), eg: Leave One Test Out/ Leave One Line Out cross validation. 
 
-
-
-
-                                       
+            
+![GS4PB_ME_CV_V2](https://github.com/user-attachments/assets/bfef4ad9-c316-4aa0-88bc-105a19fcd335)
+                           
  
  
