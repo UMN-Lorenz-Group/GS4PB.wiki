@@ -6,7 +6,7 @@ Phenotypic data from single and multi-environmental trials can be uploaded in CS
 
 After that, the user must select one or more traits for further analysis including cross validation and genomic prediction. A summary range of trait values are printed in the message box. For multi-env trial data, a plot with distribution of trait values across all the locations in the data is generated. 
 
-![GS4PB_Pheno_Load_Ex_V2](https://github.com/user-attachments/assets/bbfafe04-83fe-431d-8585-d34e020016c1)
+![Pheno_Processing_V2](https://github.com/user-attachments/assets/59fc2759-ed30-445a-a308-d828144c7c89)
 
 ### Enviromics Data 
 This is an optional step for users who want to use enviromics covariates in their GP models that include GxE effects.  
@@ -95,12 +95,10 @@ Crookston-MN | USA1 | 47.775 | -96.606 | CR | Crookston
 
 The user also needs to set the start and end date for daily weather data collection. In addition, the user can choose to get processed weather data and choose the kernel (linear or gaussian) for environmental relationship. If the user wants to use the location names in the OtherLocName column in the environmental relationship heatmap, check the use otherlocnames checkbox. 
 
-![GS4PB_Enviromics_Ex_v2](https://github.com/user-attachments/assets/115d7b25-3452-437a-a2f9-43a2902c5b53) 
 
+![Enviromics_1_V2](https://github.com/user-attachments/assets/60d2aaf2-05ca-4afa-8735-68ee1bdf6e31)
 
-
-
-
+![Enviromics_2_V2](https://github.com/user-attachments/assets/526e30c7-31ac-416f-b3e0-b9e9e250ba6f)
 
 
 
