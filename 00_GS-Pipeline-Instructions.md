@@ -8,4 +8,4 @@ ii) Design and plan your implementation of the pipeline. At this point, it is up
 
 
  
-![GS4PB_StartGSPipeline_V2](https://github.com/user-attachments/assets/83d256c3-e4a7-4c0f-b021-c47439d8fd0e)
+![GSPipelineInstructions_V2](https://github.com/user-attachments/assets/406bbdb9-563f-4727-a920-1bbc3c3a375c)
